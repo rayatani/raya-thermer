@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Printer Body -->
+    <path
+        android:fillColor="#FF7A00"
+        android:pathData="M28,42 C28,38.7 30.7,36 34,36 L74,36 C77.3,36 80,38.7 80,42 L80,72 C80,75.3 77.3,78 74,78 L34,78 C30.7,78 28,75.3 28,72 Z" />
+    <!-- Paper Slot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,24 C36,21.8 37.8,20 40,20 L68,20 C70.2,20 72,21.8 72,24 L72,36 L36,36 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,26 L68,26 M40,30 L60,30"
+        android:strokeWidth="2"
+        android:strokeColor="#B0B0B0"
+        android:strokeLineCap="round" />
+    <!-- Status LED & Feed Button -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M34,46 A3,3 0 1,0 34,52 A3,3 0 1,0 34,46 Z" />
+    <path
+        android:fillColor="#121212"
+        android:pathData="M66,48 L74,48 M66,52 L74,52"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Receipt output feed -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,62 L70,62 L70,88 L66,85 L62,88 L58,85 L54,88 L50,85 L46,88 L42,85 L38,88 Z" />
+    <!-- Text lines on receipt -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#FF7A00"
+        android:strokeLineCap="round"
+        android:pathData="M44,68 L64,68 M44,73 L58,73 M44,78 L62,78" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Raya Thermer",
+  "description": "Professional Bluetooth Classic and USB thermal ESC/POS receipt printer management and formatting application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
